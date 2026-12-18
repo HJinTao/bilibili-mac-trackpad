@@ -1,6 +1,7 @@
 # B站 Mac 触控板极简手势控制（含 UP主倍速记忆）
 
-[![Version](https://img.shields.io/badge/version-1.3.0-00AEEC?style=flat-square)](https://raw.githubusercontent.com/HJinTao/bilibili-mac-trackpad/main/bili-mac-trackpad.user.js)
+[![Greasy Fork Version](https://img.shields.io/greasyfork/v/611492?style=flat-square&logo=greasyfork&logoColor=white&label=Greasy%20Fork&color=00AEEC)](https://greasyfork.org/zh-CN/scripts/611492-b%E7%AB%99-mac-%E8%A7%A6%E6%8E%A7%E6%9D%BF%E6%9E%81%E7%AE%80%E6%89%8B%E5%8A%BF%E6%8E%A7%E5%88%B6-%E5%80%8D%E9%80%9F-%E9%9F%B3%E9%87%8F-%E8%BF%9B%E5%BA%A6-up%E4%B8%BB%E5%80%8D%E9%80%9F%E8%AE%B0%E5%BF%86)
+[![Greasy Fork Installs](https://img.shields.io/greasyfork/dt/611492?style=flat-square&label=Installs&color=670000)](https://greasyfork.org/zh-CN/scripts/611492-b%E7%AB%99-mac-%E8%A7%A6%E6%8E%A7%E6%9D%BF%E6%9E%81%E7%AE%80%E6%89%8B%E5%8A%BF%E6%8E%A7%E5%88%B6-%E5%80%8D%E9%80%9F-%E9%9F%B3%E9%87%8F-%E8%BF%9B%E5%BA%A6-up%E4%B8%BB%E5%80%8D%E9%80%9F%E8%AE%B0%E5%BF%86)
 ![Platform](https://img.shields.io/badge/macOS-Trackpad-000000?style=flat-square&logo=apple&logoColor=white)
 ![Target](https://img.shields.io/badge/Bilibili-Video%20%2F%20List%20%2F%20Bangumi-FB7299?style=flat-square&logo=bilibili&logoColor=white)
 [![License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square)](./LICENSE)
@@ -67,8 +68,8 @@
 
 ### 2. 安装本脚本（任选其一）
 
-- **GitHub 一键安装（推荐）**：**[点击直接安装 bili-mac-trackpad.user.js](https://raw.githubusercontent.com/HJinTao/bilibili-mac-trackpad/main/bili-mac-trackpad.user.js)**
-- **Greasy Fork 安装**：在 Greasy Fork 搜索脚本名并点击「安装此脚本」
+- **Greasy Fork 一键安装（推荐，支持自动更新）**：**[前往 Greasy Fork 脚本页安装](https://greasyfork.org/zh-CN/scripts/611492-b%E7%AB%99-mac-%E8%A7%A6%E6%8E%A7%E6%9D%BF%E6%9E%81%E7%AE%80%E6%89%8B%E5%8A%BF%E6%8E%A7%E5%88%B6-%E5%80%8D%E9%80%9F-%E9%9F%B3%E9%87%8F-%E8%BF%9B%E5%BA%A6-up%E4%B8%BB%E5%80%8D%E9%80%9F%E8%AE%B0%E5%BF%86)**
+- **GitHub 直装**：**[点击从 GitHub Raw 安装 bili-mac-trackpad.user.js](https://raw.githubusercontent.com/HJinTao/bilibili-mac-trackpad/main/bili-mac-trackpad.user.js)**
 - **本地手动导入**：打开脚本管理器 → 新建脚本，将 [bili-mac-trackpad.user.js](./bili-mac-trackpad.user.js) 的全部内容粘贴保存（或直接拖入浏览器窗口安装）
 
 安装完成后，打开或刷新任意 B站视频页即可使用。
@@ -117,4 +118,4 @@
 
 ## 反馈与开源协议
 
-如有功能建议或遇到页面适配问题，欢迎提交 [Issues](https://github.com/HJinTao/bilibili-mac-trackpad/issues)。本项目基于 [MIT License](./LICENSE) 开源。
+如有功能建议或遇到页面适配问题，欢迎提交 [GitHub Issues](https://github.com/HJinTao/bilibili-mac-trackpad/issues) 或在 [Greasy Fork 反馈区](https://greasyfork.org/zh-CN/scripts/611492-b%E7%AB%99-mac-%E8%A7%A6%E6%8E%A7%E6%9D%BF%E6%9E%81%E7%AE%80%E6%89%8B%E5%8A%BF%E6%8E%A7%E5%88%B6-%E5%80%8D%E9%80%9F-%E9%9F%B3%E9%87%8F-%E8%BF%9B%E5%BA%A6-up%E4%B8%BB%E5%80%8D%E9%80%9F%E8%AE%B0%E5%BF%86/feedback) 留言。本项目基于 [MIT License](./LICENSE) 开源。
